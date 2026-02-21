@@ -1,0 +1,512 @@
+Verifying RCPSP_Challenge/data/j60/j6010_1.sm against RCPSP_Challenge/results_table.txt...
+Error: No schedule found in solution file.
+Comparaison rapide avec les résultats attendus de l'article sur 5 instances :
+Loaded 480 best known solutions.
+Testing on 5 instances...
+Initialized population with best makespan: 85
+Gen 0: Best Makespan = 85
+Gen 10: Best Makespan = 85
+Applying NS at generation 11
+Applying NS at generation 12
+Applying NS at generation 13
+Applying NS at generation 14
+Applying NS at generation 15
+Applying NS at generation 16
+Applying NS at generation 17
+Applying NS at generation 18
+Applying NS at generation 19
+Applying NS at generation 20
+Gen 20: Best Makespan = 85
+Applying NS at generation 21
+Applying NS at generation 22
+Applying NS at generation 23
+Applying NS at generation 24
+Applying NS at generation 25
+Applying NS at generation 26
+Applying NS at generation 27
+Applying NS at generation 28
+Applying NS at generation 29
+Applying NS at generation 30
+Gen 30: Best Makespan = 85
+Applying NS at generation 31
+Applying NS at generation 32
+Applying NS at generation 33
+Applying NS at generation 34
+Applying NS at generation 35
+Applying NS at generation 36
+Applying NS at generation 37
+Applying NS at generation 38
+Applying NS at generation 39
+Applying NS at generation 40
+Gen 40: Best Makespan = 85
+Applying NS at generation 41
+Applying NS at generation 42
+Applying NS at generation 43
+Applying NS at generation 44
+Applying NS at generation 45
+Applying NS at generation 46
+Applying NS at generation 47
+Applying NS at generation 48
+Applying NS at generation 49
+Applying NS at generation 50
+Gen 50: Best Makespan = 85
+Applying NS at generation 51
+Applying NS at generation 52
+Applying NS at generation 53
+Applying NS at generation 54
+Applying NS at generation 55
+Applying NS at generation 56
+Applying NS at generation 57
+Applying NS at generation 58
+Applying NS at generation 59
+Applying NS at generation 60
+Gen 60: Best Makespan = 85
+Applying NS at generation 61
+Applying NS at generation 62
+Applying NS at generation 63
+Applying NS at generation 64
+Applying NS at generation 65
+Applying NS at generation 66
+Applying NS at generation 67
+Applying NS at generation 68
+Applying NS at generation 69
+Applying NS at generation 70
+Gen 70: Best Makespan = 85
+Applying NS at generation 71
+Applying NS at generation 72
+Applying NS at generation 73
+Applying NS at generation 74
+Applying NS at generation 75
+Applying NS at generation 76
+Applying NS at generation 77
+Applying NS at generation 78
+Applying NS at generation 79
+Applying NS at generation 80
+Gen 80: Best Makespan = 85
+Applying NS at generation 81
+Applying NS at generation 82
+Applying NS at generation 83
+Applying NS at generation 84
+Applying NS at generation 85
+Applying NS at generation 86
+Applying NS at generation 87
+Applying NS at generation 88
+Applying NS at generation 89
+Applying NS at generation 90
+Gen 90: Best Makespan = 85
+Applying NS at generation 91
+Applying NS at generation 92
+Applying NS at generation 93
+Applying NS at generation 94
+Applying NS at generation 95
+Applying NS at generation 96
+Applying NS at generation 97
+Applying NS at generation 98
+Applying NS at generation 99
+j6010_1.sm: Found=85, Best=85, Gap=0.00%
+Initialized population with best makespan: 73
+Gen 0: Best Makespan = 73
+Gen 10: Best Makespan = 73
+Applying NS at generation 11
+Applying NS at generation 12
+Applying NS at generation 13
+Applying NS at generation 14
+Applying NS at generation 15
+Applying NS at generation 16
+Applying NS at generation 17
+Applying NS at generation 18
+Applying NS at generation 19
+Applying NS at generation 20
+Gen 20: Best Makespan = 73
+Applying NS at generation 21
+Applying NS at generation 22
+Applying NS at generation 23
+Applying NS at generation 24
+Applying NS at generation 25
+Applying NS at generation 26
+Applying NS at generation 27
+Applying NS at generation 28
+Applying NS at generation 29
+Applying NS at generation 30
+Gen 30: Best Makespan = 73
+Applying NS at generation 31
+Applying NS at generation 32
+Applying NS at generation 33
+Applying NS at generation 34
+Applying NS at generation 35
+Applying NS at generation 36
+Applying NS at generation 37
+Applying NS at generation 38
+Applying NS at generation 39
+Applying NS at generation 40
+Gen 40: Best Makespan = 73
+Applying NS at generation 41
+Applying NS at generation 42
+Applying NS at generation 43
+Applying NS at generation 44
+Applying NS at generation 45
+Applying NS at generation 46
+Applying NS at generation 47
+Applying NS at generation 48
+Applying NS at generation 49
+Applying NS at generation 50
+Gen 50: Best Makespan = 73
+Applying NS at generation 51
+Applying NS at generation 52
+Applying NS at generation 53
+Applying NS at generation 54
+Applying NS at generation 55
+Applying NS at generation 56
+Applying NS at generation 57
+Applying NS at generation 58
+Applying NS at generation 59
+Applying NS at generation 60
+Gen 60: Best Makespan = 73
+Applying NS at generation 61
+Applying NS at generation 62
+Applying NS at generation 63
+Applying NS at generation 64
+Applying NS at generation 65
+Applying NS at generation 66
+Applying NS at generation 67
+Applying NS at generation 68
+Applying NS at generation 69
+Applying NS at generation 70
+Gen 70: Best Makespan = 73
+Applying NS at generation 71
+Applying NS at generation 72
+Applying NS at generation 73
+Applying NS at generation 74
+Applying NS at generation 75
+Applying NS at generation 76
+Applying NS at generation 77
+Applying NS at generation 78
+Applying NS at generation 79
+Applying NS at generation 80
+Gen 80: Best Makespan = 73
+Applying NS at generation 81
+Applying NS at generation 82
+Applying NS at generation 83
+Applying NS at generation 84
+Applying NS at generation 85
+Applying NS at generation 86
+Applying NS at generation 87
+Applying NS at generation 88
+Applying NS at generation 89
+Applying NS at generation 90
+Gen 90: Best Makespan = 73
+Applying NS at generation 91
+Applying NS at generation 92
+Applying NS at generation 93
+Applying NS at generation 94
+Applying NS at generation 95
+Applying NS at generation 96
+Applying NS at generation 97
+Applying NS at generation 98
+Applying NS at generation 99
+j6010_10.sm: Found=73, Best=73, Gap=0.00%
+Initialized population with best makespan: 62
+Gen 0: Best Makespan = 62
+Gen 10: Best Makespan = 62
+Applying NS at generation 11
+Applying NS at generation 12
+Applying NS at generation 13
+Applying NS at generation 14
+Applying NS at generation 15
+Applying NS at generation 16
+Applying NS at generation 17
+Applying NS at generation 18
+Applying NS at generation 19
+Applying NS at generation 20
+Gen 20: Best Makespan = 62
+Applying NS at generation 21
+Applying NS at generation 22
+Applying NS at generation 23
+Applying NS at generation 24
+Applying NS at generation 25
+Applying NS at generation 26
+Applying NS at generation 27
+Applying NS at generation 28
+Applying NS at generation 29
+Applying NS at generation 30
+Gen 30: Best Makespan = 62
+Applying NS at generation 31
+Applying NS at generation 32
+Applying NS at generation 33
+Applying NS at generation 34
+Applying NS at generation 35
+Applying NS at generation 36
+Applying NS at generation 37
+Applying NS at generation 38
+Applying NS at generation 39
+Applying NS at generation 40
+Gen 40: Best Makespan = 62
+Applying NS at generation 41
+Applying NS at generation 42
+Applying NS at generation 43
+Applying NS at generation 44
+Applying NS at generation 45
+Applying NS at generation 46
+Applying NS at generation 47
+Applying NS at generation 48
+Applying NS at generation 49
+Applying NS at generation 50
+Gen 50: Best Makespan = 62
+Applying NS at generation 51
+Applying NS at generation 52
+Applying NS at generation 53
+Applying NS at generation 54
+Applying NS at generation 55
+Applying NS at generation 56
+Applying NS at generation 57
+Applying NS at generation 58
+Applying NS at generation 59
+Applying NS at generation 60
+Gen 60: Best Makespan = 62
+Applying NS at generation 61
+Applying NS at generation 62
+Applying NS at generation 63
+Applying NS at generation 64
+Applying NS at generation 65
+Applying NS at generation 66
+Applying NS at generation 67
+Applying NS at generation 68
+Applying NS at generation 69
+Applying NS at generation 70
+Gen 70: Best Makespan = 62
+Applying NS at generation 71
+Applying NS at generation 72
+Applying NS at generation 73
+Applying NS at generation 74
+Applying NS at generation 75
+Applying NS at generation 76
+Applying NS at generation 77
+Applying NS at generation 78
+Applying NS at generation 79
+Applying NS at generation 80
+Gen 80: Best Makespan = 62
+Applying NS at generation 81
+Applying NS at generation 82
+Applying NS at generation 83
+Applying NS at generation 84
+Applying NS at generation 85
+Applying NS at generation 86
+Applying NS at generation 87
+Applying NS at generation 88
+Applying NS at generation 89
+Applying NS at generation 90
+Gen 90: Best Makespan = 62
+Applying NS at generation 91
+Applying NS at generation 92
+Applying NS at generation 93
+Applying NS at generation 94
+Applying NS at generation 95
+Applying NS at generation 96
+Applying NS at generation 97
+Applying NS at generation 98
+Applying NS at generation 99
+j6010_2.sm: Found=62, Best=62, Gap=0.00%
+Initialized population with best makespan: 72
+Gen 0: Best Makespan = 72
+Gen 10: Best Makespan = 72
+Applying NS at generation 11
+Applying NS at generation 12
+Applying NS at generation 13
+Applying NS at generation 14
+Applying NS at generation 15
+Applying NS at generation 16
+Applying NS at generation 17
+Applying NS at generation 18
+Applying NS at generation 19
+Applying NS at generation 20
+Gen 20: Best Makespan = 72
+Applying NS at generation 21
+Applying NS at generation 22
+Applying NS at generation 23
+Applying NS at generation 24
+Applying NS at generation 25
+Applying NS at generation 26
+Applying NS at generation 27
+Applying NS at generation 28
+Applying NS at generation 29
+Applying NS at generation 30
+Gen 30: Best Makespan = 72
+Applying NS at generation 31
+Applying NS at generation 32
+Applying NS at generation 33
+Applying NS at generation 34
+Applying NS at generation 35
+Applying NS at generation 36
+Applying NS at generation 37
+Applying NS at generation 38
+Applying NS at generation 39
+Applying NS at generation 40
+Gen 40: Best Makespan = 72
+Applying NS at generation 41
+Applying NS at generation 42
+Applying NS at generation 43
+Applying NS at generation 44
+Applying NS at generation 45
+Applying NS at generation 46
+Applying NS at generation 47
+Applying NS at generation 48
+Applying NS at generation 49
+Applying NS at generation 50
+Gen 50: Best Makespan = 72
+Applying NS at generation 51
+Applying NS at generation 52
+Applying NS at generation 53
+Applying NS at generation 54
+Applying NS at generation 55
+Applying NS at generation 56
+Applying NS at generation 57
+Applying NS at generation 58
+Applying NS at generation 59
+Applying NS at generation 60
+Gen 60: Best Makespan = 72
+Applying NS at generation 61
+Applying NS at generation 62
+Applying NS at generation 63
+Applying NS at generation 64
+Applying NS at generation 65
+Applying NS at generation 66
+Applying NS at generation 67
+Applying NS at generation 68
+Applying NS at generation 69
+Applying NS at generation 70
+Gen 70: Best Makespan = 72
+Applying NS at generation 71
+Applying NS at generation 72
+Applying NS at generation 73
+Applying NS at generation 74
+Applying NS at generation 75
+Applying NS at generation 76
+Applying NS at generation 77
+Applying NS at generation 78
+Applying NS at generation 79
+Applying NS at generation 80
+Gen 80: Best Makespan = 72
+Applying NS at generation 81
+Applying NS at generation 82
+Applying NS at generation 83
+Applying NS at generation 84
+Applying NS at generation 85
+Applying NS at generation 86
+Applying NS at generation 87
+Applying NS at generation 88
+Applying NS at generation 89
+Applying NS at generation 90
+Gen 90: Best Makespan = 72
+Applying NS at generation 91
+Applying NS at generation 92
+Applying NS at generation 93
+Applying NS at generation 94
+Applying NS at generation 95
+Applying NS at generation 96
+Applying NS at generation 97
+Applying NS at generation 98
+Applying NS at generation 99
+j6010_3.sm: Found=72, Best=72, Gap=0.00%
+Initialized population with best makespan: 80
+Gen 0: Best Makespan = 80
+Gen 10: Best Makespan = 80
+Applying NS at generation 11
+Applying NS at generation 12
+Applying NS at generation 13
+Applying NS at generation 14
+Applying NS at generation 15
+Applying NS at generation 16
+Applying NS at generation 17
+Applying NS at generation 18
+Applying NS at generation 19
+Applying NS at generation 20
+Gen 20: Best Makespan = 80
+Applying NS at generation 21
+Applying NS at generation 22
+Applying NS at generation 23
+Applying NS at generation 24
+Applying NS at generation 25
+Applying NS at generation 26
+Applying NS at generation 27
+Applying NS at generation 28
+Applying NS at generation 29
+Applying NS at generation 30
+Gen 30: Best Makespan = 80
+Applying NS at generation 31
+Applying NS at generation 32
+Applying NS at generation 33
+Applying NS at generation 34
+Applying NS at generation 35
+Applying NS at generation 36
+Applying NS at generation 37
+Applying NS at generation 38
+Applying NS at generation 39
+Applying NS at generation 40
+Gen 40: Best Makespan = 80
+Applying NS at generation 41
+Applying NS at generation 42
+Applying NS at generation 43
+Applying NS at generation 44
+Applying NS at generation 45
+Applying NS at generation 46
+Applying NS at generation 47
+Applying NS at generation 48
+Applying NS at generation 49
+Applying NS at generation 50
+Gen 50: Best Makespan = 80
+Applying NS at generation 51
+Applying NS at generation 52
+Applying NS at generation 53
+Applying NS at generation 54
+Applying NS at generation 55
+Applying NS at generation 56
+Applying NS at generation 57
+Applying NS at generation 58
+Applying NS at generation 59
+Applying NS at generation 60
+Gen 60: Best Makespan = 80
+Applying NS at generation 61
+Applying NS at generation 62
+Applying NS at generation 63
+Applying NS at generation 64
+Applying NS at generation 65
+Applying NS at generation 66
+Applying NS at generation 67
+Applying NS at generation 68
+Applying NS at generation 69
+Applying NS at generation 70
+Gen 70: Best Makespan = 80
+Applying NS at generation 71
+Applying NS at generation 72
+Applying NS at generation 73
+Applying NS at generation 74
+Applying NS at generation 75
+Applying NS at generation 76
+Applying NS at generation 77
+Applying NS at generation 78
+Applying NS at generation 79
+Applying NS at generation 80
+Gen 80: Best Makespan = 80
+Applying NS at generation 81
+Applying NS at generation 82
+Applying NS at generation 83
+Applying NS at generation 84
+Applying NS at generation 85
+Applying NS at generation 86
+Applying NS at generation 87
+Applying NS at generation 88
+Applying NS at generation 89
+Applying NS at generation 90
+Gen 90: Best Makespan = 80
+Applying NS at generation 91
+Applying NS at generation 92
+Applying NS at generation 93
+Applying NS at generation 94
+Applying NS at generation 95
+Applying NS at generation 96
+Applying NS at generation 97
+Applying NS at generation 98
+Applying NS at generation 99
+j6010_4.sm: Found=80, Best=80, Gap=0.00%
+
+Average Gap: 0.00%
